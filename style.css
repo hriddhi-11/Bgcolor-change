@@ -1,0 +1,40 @@
+h1{
+    text-align: center;
+    padding-bottom: 20px;
+    margin-top: 70px;
+    font-size: 40px;
+}
+.container{
+    margin:29px;
+    padding:56px;
+    display:flex;
+    justify-content:center;
+    gap:40px;
+   
+}
+button{
+  
+    margin:20px;
+    font-size: large;
+    width: 150px;
+    padding: 25px 40px;
+
+   
+}
+
+#Red{
+    background-color:  red;
+    color:white;
+    
+   
+}
+#Blue{
+    background-color: blue;
+    color:white;
+   
+}
+#Green{
+    background-color: green;
+    color:white;
+   
+}
